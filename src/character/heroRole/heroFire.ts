@@ -8,7 +8,7 @@ export class HeroFire extends Hero {
         const skills: Skill[] = [
             {
                 name: "Flame Slash",
-                mpCost: 25,
+                mpCost: 0,
                 damage: 110,
                 mpPlus: 0,
                 hpPlus: 0,
@@ -35,8 +35,8 @@ export class HeroFire extends Hero {
             },
             {
                 name: "Hellfire Execution",
-                mpCost: 80,
-                damage: 250,
+                mpCost: 0,
+                damage: 9999,
                 mpPlus: 0,
                 hpPlus: 50,
                 defensePlus: 10,

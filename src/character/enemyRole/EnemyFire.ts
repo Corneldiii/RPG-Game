@@ -2,7 +2,7 @@
 import { Enemy } from "../enemy";
 import type { Skill } from "../../skills/skill";
 
-export class EnemyEarth extends Enemy {
+export class EnemyFire extends Enemy {
     constructor() {
 
         const skills: Skill[] = [

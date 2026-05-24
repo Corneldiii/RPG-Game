@@ -7,7 +7,7 @@ export class HeroEarth extends Hero {
         const skills: Skill[] = [
             {
                 name: "Stone Punch",
-                mpCost: 10,
+                mpCost: 0,
                 damage: 90,
                 mpPlus: 0,
                 hpPlus: 10,

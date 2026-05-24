@@ -7,7 +7,7 @@ export class HeroWater extends Hero {
         const skills: Skill[] = [
             {
                 name: "Hydro Pierce",
-                mpCost: 20,
+                mpCost:10,
                 damage: 100,
                 mpPlus: 5,
                 hpPlus: 10,
