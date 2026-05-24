@@ -6,52 +6,52 @@ export class HeroEarth extends Hero {
     constructor() {
         const skills: Skill[] = [
             {
-                name: "Flame Burst",
-                mpCost: 30,
-                damage: 120,
-                mpPlus: 5,
-                hpPlus: 20,
+                name: "Stone Punch",
+                mpCost: 10,
+                damage: 90,
+                mpPlus: 0,
+                hpPlus: 10,
                 defensePlus: 0,
-                description: "Ledakan api cepat yang menghantam satu target dengan panas intens."
+                description: "Pukulan dasar yang diperkuat energi tanah, memberi serangan fisik kuat ke satu target."
             },
             {
-                name: "Inferno Spiral",
-                mpCost: 55,
-                damage: 180,
-                mpPlus: 10,
-                hpPlus: 30,
+                name: "Gaia Fist Barrage",
+                mpCost: 20,
+                damage: 140,
+                mpPlus: 0,
+                hpPlus: 20,
                 defensePlus: 2,
-                description: "Pusaran api besar yang membakar musuh di area dan meninggalkan efek burn."
+                description: "Tinju bertubi-tubi cepat dengan tenaga bumi, menghajar musuh tanpa memberi celah."
             },
             {
-                name: "Blazing Armor",
-                mpCost: 40,
-                damage: 50,
-                mpPlus: 15,
-                hpPlus: 40,
-                defensePlus: 10,
-                description: "Armor api yang meningkatkan ATK dan membakar musuh yang menyerang selama 3 turn."
-            },
-            {
-                name: "Meteor Flare",
-                mpCost: 70,
-                damage: 220,
+                name: "Rumble Breaker",
+                mpCost: 35,
+                damage: 200,
                 mpPlus: 0,
                 hpPlus: 25,
-                defensePlus: 3,
-                description: "Meteor api jatuh dari langit dan menghantam musuh dengan daya hancur besar."
+                defensePlus: 5,
+                description: "Gabungan Stone Punch dan Gaia Fist Barrage yang diakhiri dengan batu besar muncul dari tanah untuk menghantam target."
             },
             {
-                name: "Crimson Lash",
-                mpCost: 25,
-                damage: 95,
-                mpPlus: 8,
-                hpPlus: 15,
-                defensePlus: 1,
-                description: "Cambukan api cepat yang menyerang target beberapa kali."
+                name: "Earth Titan Grasp",
+                mpCost: 60,
+                damage: 260,
+                mpPlus: 0,
+                hpPlus: 40,
+                defensePlus: 8,
+                description: "Tanah membentuk tangan raksasa yang menggenggam musuh, mengangkatnya, lalu membantingnya ke tanah dengan kekuatan luar biasa."
+            },
+            {
+                name: "Monk Meditation",
+                mpCost: 0,
+                damage: 0,
+                mpPlus: 40,
+                hpPlus: 80,
+                defensePlus: 5,
+                description: "Sesi meditasi mendalam yang memulihkan HP dan MP sambil menstabilkan energi bumi dalam tubuh."
             }
         ];
-        
-        super("Vulcanis", 650, 120, 80, 25, skills, 1);
+
+        super("Terramonk", 900, 130, 65, 60, skills, 1);
     }
 }

@@ -1,4 +1,4 @@
-// HeroEarth.ts
+// HeroWater.ts
 import { Hero } from "../hero";
 import type { Skill } from "../../skills/skill";
 
@@ -6,49 +6,49 @@ export class HeroWater extends Hero {
     constructor() {
         const skills: Skill[] = [
             {
-                name: "Aqua Surge",
-                mpCost: 40,
-                damage: 150,
-                mpPlus: 15,
+                name: "Hydro Pierce",
+                mpCost: 20,
+                damage: 100,
+                mpPlus: 5,
+                hpPlus: 10,
+                defensePlus: 0,
+                description: "Tebasan pedang air yang berubah menjadi tusukan cepat dan tajam ke satu target."
+            },
+            {
+                name: "Twin Tide Thrust",
+                mpCost: 30,
+                damage: 160,
+                mpPlus: 8,
+                hpPlus: 15,
+                defensePlus: 2,
+                description: "Dua kali tusukan pedang air berkecepatan tinggi yang menghantam musuh secara beruntun."
+            },
+            {
+                name: "Aqua Rift Breaker",
+                mpCost: 45,
+                damage: 210,
+                mpPlus: 10,
                 hpPlus: 20,
-                defensePlus: 5,
-                description: "Semburan air bertekanan tinggi yang menghantam musuh dengan daya ledak besar."
+                defensePlus: 3,
+                description: "Gabungan Hydro Pierce dan Twin Tide Thrust, diakhiri dengan semburan air dari tanah yang menghantam target."
             },
             {
-                name: "Tidal Obliteration",
-                mpCost: 75,
-                damage: 230,
-                mpPlus: 25,
-                hpPlus: 40,
-                defensePlus: 8,
-                description: "Gelombang raksasa menerjang area luas, memberikan damage besar ke semua musuh."
-            },
-            {
-                name: "Frostcurrent Bind",
-                mpCost: 50,
-                damage: 110,
-                mpPlus: 20,
+                name: "Leviathan Needle Rain",
+                mpCost: 80,
+                damage: 270,
+                mpPlus: 15,
                 hpPlus: 25,
-                defensePlus: 10,
-                description: "Arus air dingin membekukan musuh, memperlambat mereka selama 2 turn."
+                defensePlus: 5,
+                description: "Air tanah dipanggil ke permukaan lalu dibentuk menjadi ribuan jarum air yang menghujani area musuh."
             },
             {
-                name: "Oceanic Rupture",
-                mpCost: 90,
-                damage: 280,
-                mpPlus: 30,
-                hpPlus: 30,
-                defensePlus: 12,
-                description: "Retakan tekanan air dari bawah tanah meledak ke atas, memberikan damage masif."
-            },
-            {
-                name: "Abyssal Pressure",
-                mpCost: 65,
-                damage: 180,
-                mpPlus: 18,
-                hpPlus: 35,
-                defensePlus: 6,
-                description: "Tekanan air dari kedalaman menghancurkan musuh dengan peluang stun 30%."
+                name: "Ocean Blessing",
+                mpCost: 25,
+                damage: 0,
+                mpPlus: 35,
+                hpPlus: 80,
+                defensePlus: 5,
+                description: "Energi penyembuhan air menyembuhkan HP dan MP pengguna atau sekutu terdekat."
             }
         ];
 

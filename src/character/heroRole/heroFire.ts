@@ -1,56 +1,49 @@
-// HeroEarth.ts
+// HeroFire.ts
 import { Hero } from "../hero";
 import type { Skill } from "../../skills/skill";
+import { Element } from "../../types/Element";
 
 export class HeroFire extends Hero {
     constructor() {
         const skills: Skill[] = [
             {
-                name: "Terra Break",
-                mpCost: 35,
-                damage: 120,
-                mpPlus: 0,
-                hpPlus: 150,
-                defensePlus: 5,
-                description: "Menghentakkan tanah dan menciptakan gelombang retakan yang merusak musuh di area kecil."
-            },
-            {
-                name: "Stonefang Pillars",
-                mpCost: 50,
-                damage: 100,
-                mpPlus: 0,
-                hpPlus: 100,
-                defensePlus: 10,
-                description: "Pilar-pilar batu muncul dari tanah dan menusuk musuh dari berbagai arah."
-            },
-            {
-                name: "Gaia Armor",
-                mpCost: 30,
-                damage: 0,
-                mpPlus: 0,
-                hpPlus: 250,
-                defensePlus: 55,
-                description: "Energi bumi melapisi tubuh dengan mineral padat, meningkatkan DEF dan ketahanan selama 3 turn."
-            },
-            {
-                name: "Landslide Crash",
-                mpCost: 60,
-                damage: 170,
-                mpPlus: 0,
-                hpPlus: 120,
-                defensePlus: 8,
-                description: "Longsoran batu besar menghantam semua musuh dengan daya rusak masif."
-            },
-            {
-                name: "Earthbind Root",
+                name: "Flame Slash",
                 mpCost: 25,
-                damage: 70,
-                mpPlus: 10,
-                hpPlus: 80,
-                defensePlus: 12,
-                description: "Akar tanah melilit musuh, memberikan damage serta meningkatkan stabilitas tubuh pengguna."
+                damage: 110,
+                mpPlus: 0,
+                hpPlus: 0,
+                defensePlus: 0,
+                description: "Tebasan pedang berlapis api yang memberikan serangan dasar elemen api."
+            },
+            {
+                name: "Blazing Cyclone",
+                mpCost: 40,
+                damage: 130,
+                mpPlus: 0,
+                hpPlus: 0,
+                defensePlus: 5,
+                description: "Ksatria memutar tubuhnya cepat sambil membentuk pusaran api yang membakar musuh di sekitar."
+            },
+            {
+                name: "Inferno Burst",
+                mpCost: 55,
+                damage: 180,
+                mpPlus: 0,
+                hpPlus: 20,
+                defensePlus: 0,
+                description: "Gabungan dari Flame Slash dan Blazing Cyclone; serangan beruntun yang diakhiri ledakan api besar."
+            },
+            {
+                name: "Hellfire Execution",
+                mpCost: 80,
+                damage: 250,
+                mpPlus: 0,
+                hpPlus: 50,
+                defensePlus: 10,
+                description: "Pedang dilumuri api pekat, lalu digunakan untuk tebasan ultimatum yang membakar target secara brutal."
             }
         ];
-        super("Obsidayn", 1000, 200, 15, 80, skills, 0);
+
+        super("Vulcanis", 650, 120, 120, 25, skills, Element.Fire);
     }
 }
